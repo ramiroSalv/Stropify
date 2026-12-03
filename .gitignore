@@ -42,3 +42,8 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Audio files
+/public/assets/audios/
+/public/assets/audio/*
+!/public/assets/audio/.gitkeep

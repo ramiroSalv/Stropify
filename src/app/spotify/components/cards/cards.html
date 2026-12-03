@@ -1,0 +1,7 @@
+<section class="md:flex justify-between gap-x-[1.33%] gap-y-[3.5vh] h-full flex-wrap">
+  @for(card of cards; track card.id){
+    <app-card [genre]="card.genre" class="w-[24%]" />
+  }@empty {
+    <h1>No hay generos</h1>
+  }
+</section>

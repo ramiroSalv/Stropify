@@ -57,3 +57,14 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## ToDo
+
+- [ ] Al hacer click en un genero que se inicialize una canción aleatoria dentro de ese genero.
+- [ ] Tarea pendiente
+- [x] Tarea finalizada
+
+## Disclaimer
+This project is a personal educational clone inspired by Spotify.
+It is not affiliated with, endorsed by, or connected to Spotify.
+All branding, audio, and visual assets used for learning/demo purposes should be replaced with original or royalty-free content.

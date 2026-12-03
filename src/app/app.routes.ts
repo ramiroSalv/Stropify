@@ -1,3 +1,5 @@
 import { Routes } from '@angular/router';
 
-export const routes: Routes = [];
+import { Spotify } from './spotify/spotify.component';
+
+export const routes: Routes = [{ path: 'spotify', component: Spotify }];
